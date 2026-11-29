@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "accumcheck"
+version = "0.1.0"
+description = "Offline exact audits of declared multi-rank gradient-accumulation loss weights"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Anish Pentyala"}]
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+accumcheck = "accumcheck.__main__:main"
+
+[tool.setuptools]
+packages = ["accumcheck"]
