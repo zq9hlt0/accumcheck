@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "world_size": 2,
+  "sync_divisor": 2,
+  "windows": [
+    {
+      "id": "update-1",
+      "microsteps": 1,
+      "batches": [
+        {
+          "rank": 0,
+          "microstep": 0,
+          "targets": 1,
+          "reduction": "mean",
+          "backward_scale": 1
+        },
+        {
+          "rank": 1,
+          "microstep": 0,
+          "targets": 9,
+          "reduction": "mean",
+          "backward_scale": 1
+        }
+      ]
+    }
+  ]
+}
